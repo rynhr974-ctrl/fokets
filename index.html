@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foket's Nabeul - Menu Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #E30613;
+            --glass: rgba(0, 0, 0, 0.6);
+            --accent-green: #97B094;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1974&auto=format&fit=crop'); /* Taswira mta3 resto pro */
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            animation: fadeInDown 1s ease;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid var(--primary-red);
+            background: white;
+            padding: 5px;
+            box-shadow: 0 0 20px rgba(227, 6, 19, 0.4);
+        }
+
+        h1 {
+            font-family: 'Anton', sans-serif;
+            font-size: 2.5rem;
+            margin: 15px 0 5px;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .tagline {
+            font-size: 0.9rem;
+            color: var(--accent-green);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            padding-bottom: 50px;
+        }
+
+        .category-header {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.5rem;
+            color: var(--primary-red);
+            text-align: left;
+            margin: 30px 0 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 5px;
+        }
+
+        .menu-item {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateX(10px);
+            border-color: var(--primary-red);
+        }
+
+        .item-details h3 {
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .item-details p {
+            margin: 3px 0 0;
+            font-size: 0.8rem;
+            color: #ccc;
+        }
+
+        .price {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.2rem;
+            color: var(--primary-red);
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            opacity: 0.6;
+            padding-bottom: 30px;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive Fix */
+        @media (max-width: 480px) {
+            h1 { font-size: 2rem; }
+            .container { width: 95%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="c:\Users\ASUS\Desktop\foket's\fokets.png" alt="Foket's" class="logo" onerror="this.src='https://via.placeholder.com/100?text=FOKET'">
+        <h1>FOKET'S NABEUL</h1>
+        <div class="tagline">Coffee • Pizza • Pastry</div>
+    </header>
+
+    <div class="container">
+
+        <div class="category-header">🍕 PIZZAS</div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>Margherita</h3>
+                <p>Sauce tomate, Mozzarella, Basilic, Huile d'olive</p>
+            </div>
+            <div class="price">11<sup>DT</sup></div>
+        </div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>Neptune</h3>
+                <p>Sauce tomate, Mozzarella, Thon, Olives, Oignons</p>
+            </div>
+            <div class="price">14<sup>DT</sup></div>
+        </div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>4 Fromages</h3>
+                <p>Mozzarella, Parmesan, Roquefort, Emmental</p>
+            </div>
+            <div class="price">17<sup>DT</sup></div>
+        </div>
+
+        <div class="category-header">🍝 PASTA</div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>Penne Arrabbiata</h3>
+                <p>Sauce tomate piquante, Ail, Persil</p>
+            </div>
+            <div class="price">13<sup>DT</sup></div>
+        </div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>Spaghetti Carbonara</h3>
+                <p>Crème fraîche, Lardons, Jaune d'œuf, Parmesan</p>
+            </div>
+            <div class="price">16<sup>DT</sup></div>
+        </div>
+
+        <div class="category-header">☕ COFFEE & SWEETS</div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>Espresso / Direct</h3>
+                <p>Café italien authentique</p>
+            </div>
+            <div class="price">3.5<sup>DT</sup></div>
+        </div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>Capucin</h3>
+                <p>Espresso avec mousse de lait</p>
+            </div>
+            <div class="price">4.2<sup>DT</sup></div>
+        </div>
+        <div class="menu-item">
+            <div class="item-details">
+                <h3>Crêpe Nutella</h3>
+                <p>Chocolat Nutella, Banane, Amandes</p>
+            </div>
+            <div class="price">9<sup>DT</sup></div>
+        </div>
+
+    </div>
+
+    <footer>&copy; 2026 Foket's Nabeul. Design by Hmida Hriga.</footer>
+
+</body>
+</html>
